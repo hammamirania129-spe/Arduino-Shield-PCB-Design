@@ -4,6 +4,14 @@
 
 
 
+<p align="center">
+
+&#x20; <img src="images/pcb-3d.png" width="600" alt="3D Arduino Shield PCB">
+
+</p>
+
+
+
 An electronic design project focused on \*\*Arduino Shield development\*\*, \*\*schematic design\*\*, \*\*PCB routing\*\* and \*\*3D visualization\*\* using KiCad.
 
 
@@ -64,6 +72,30 @@ An electronic design project focused on \*\*Arduino Shield development\*\*, \*\*
 
 
 
+\## 📐 Electronic Schematic
+
+
+
+<p align="center">
+
+&#x20; <img src="images/schematic.png" width="750" alt="Electronic Schematic">
+
+</p>
+
+
+
+\## 🔧 PCB Layout \& Routing
+
+
+
+<p align="center">
+
+&#x20; <img src="images/pcb-layout.png" width="750" alt="PCB Layout">
+
+</p>
+
+
+
 \## 📂 Project Structure
 
 
@@ -72,25 +104,17 @@ An electronic design project focused on \*\*Arduino Shield development\*\*, \*\*
 
 \- \*\*fritzing/\*\* — Fritzing project file.
 
-\- \*\*images/\*\* — Project visualization.
+\- \*\*images/\*\* — Project visualizations.
 
 
 
-\## 📸 Project Preview
-
-
-
-!\[Arduino Shield PCB Design](images/pcb-design.webp)
-
-
-
-\## 🔧 Getting Started
+\## 💻 Getting Started
 
 
 
 1\. Install \*\*KiCad\*\*.
 
-2\. Open the project file `kicad/RaniaPcb.kicad\_pro`.
+2\. Open `kicad/RaniaPcb.kicad\_pro`.
 
 3\. Explore the \*\*electronic schematic\*\*.
 
