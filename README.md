@@ -81,10 +81,6 @@ An electronic design project focused on **Arduino Shield development**, **schema
 - **Year:** 2026
 - **Field:** Electronics and Embedded Systems
 
-## 📌 PROJECT STATUS
-
-Academic PCB design project. Physical PCB manufacturing and hardware validation are not documented in this repository.
-
 ---
 
 🔌 **ELECTRONICS | PCB DESIGN | EMBEDDED SYSTEMS | HARDWARE ENGINEERING**
